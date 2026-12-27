@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "elementalpowers",
+  "version": "0.1.0",
+  "name": "Elemental Powers",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.elementalpowers.ElementalPowers"],
+    "client": ["com.elementalpowers.client.ElementalClient"]
+  },
+  "mixins": ["elementalpowers.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
